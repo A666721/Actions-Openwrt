@@ -18,6 +18,9 @@ env:
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
 #  schedule:
 #    - cron: 0 */18 * * *
 
